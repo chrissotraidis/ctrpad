@@ -1,5 +1,26 @@
 # Retail-Parity Evidence
 
+## What works
+
+| Area | Current result |
+|---|---|
+| Native game | CTR Native/CTR-ModSDK game source runs through CTRPad's host platform layer |
+| Apple targets | Thin ARM64 macOS, iPhone, iPad, and Simulator products build |
+| Rendering | Native macOS OpenGL and shared GLES 3 Apple-mobile presentation |
+| Game setup | macOS file picker and iOS/iPadOS Files import with disc validation |
+| Resolution | Persistent 1×–4× internal geometry resolution across macOS, iPhone, and iPad |
+| Touch | Dynamic analog steering, complete controls, layout editing, opacity, handedness, and Gas lock |
+| Controllers | SDL controller mapping, axes, hot-plug, slot ownership, and rumble path |
+| Saves | Private memory cards, atomic replacement, and non-destructive app updates |
+| Lifecycle | Rotation, resizing, background/foreground, and held-input cleanup |
+| Audio | Native mixing, XA/music/voice playback, and UIKit tracking-safe frame scheduling |
+| Packaging | Retail-data exclusion, exact source identity, macOS ZIP support, and unsigned or user-signed IPA output |
+| Local multiplayer | Original game paths and desktop controller slots are present; complete physical acceptance remains open |
+
+Detailed evidence and remaining hardware gates are below.
+
+## Evidence
+
 This directory contains the deterministic baseline definition, scripted
 input fixtures that contain no retail data, comparison-tool documentation, and
 per-milestone results.

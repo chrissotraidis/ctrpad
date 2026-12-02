@@ -1,5 +1,37 @@
 # CTRPad build history
 
+## How the Apple port was built
+
+To our knowledge, this is the first documented native iPhone and iPad port
+built from the CTR-ModSDK/CTR Native codebase. That is an Apple-platform claim,
+not a claim that CTRPad created the first native CTR port: CTR Native established
+the Windows and Linux port on which this work is based.
+
+CTRPad's Apple work was not a wrapper around an emulator. The project converted
+the inherited 32-bit host assumptions for LP64/ARM64, kept PlayStation-shaped
+serialized data separate from native pointers, brought the renderer to shared
+OpenGL/GLES semantics, added Apple storage and lifecycle boundaries, and then
+built touch, signing, packaging, and device-verification layers around the
+native game.
+
+The initial Apple campaign ran from July 29 through August 2, 2026. The
+repository intentionally retains the complete technical record:
+
+- [Build-history overview](README.md) — the readable phase map.
+- [Three-day timeline](THREE-DAY-TIMELINE.md) — chronological
+  milestones and publication boundaries.
+- [Engineering journal](ENGINEERING-JOURNAL.md) — commands,
+  debugger evidence, hashes, failures, corrections, and rejected routes.
+- [Architecture records](../architecture/) — the LP64 conversion and durable
+  design decisions.
+- [Parity reports](../parity/README.md) — focused, timestamped validation
+  results and their explicit limits.
+
+The port was developed with AI-assisted engineering through Codex under
+maintainer direction. The committed journal is the auditable record: failed
+experiments are preserved, and build, Simulator, installed process, and
+physical play evidence are not treated as interchangeable.
+
 ## Purpose
 
 This is the canonical map of the initial CTRPad Apple-port campaign from goal
