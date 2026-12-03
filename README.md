@@ -12,7 +12,7 @@
   <img alt="Game data not included" src="https://img.shields.io/badge/game%20data-not%20included-FF453A">
   <a href="https://github.com/chrissotraidis/padmint"><img alt="Build CTRPad with PadMint" src="https://img.shields.io/badge/PadMint-build%20your%20own-3EB489"></a>
   <a href="https://github.com/chrissotraidis/ctrpad/actions/workflows/apple-packages.yml"><img alt="Apple package builds" src="https://github.com/chrissotraidis/ctrpad/actions/workflows/apple-packages.yml/badge.svg"></a>
-  <a href="https://discord.gg/wzw2qjp5JF"><img alt="Join the Discord community" src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&amp;logoColor=white"></a>
+  <a href="https://discord.gg/xwHfUD2bxW"><img alt="Join the Discord community" src="https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?logo=discord&amp;logoColor=white"></a>
 </p>
 
 **Crash Team Racing, rebuilt as a native app for Apple Silicon Mac, iPhone and iPad.**
@@ -218,7 +218,7 @@ corresponding-source archive are covered in the build instructions.
 
 ## Community and support
 
-[Join the Discord](https://discord.gg/wzw2qjp5JF) for help and news, or
+[Join the Discord](https://discord.gg/xwHfUD2bxW) for help and news, or
 [open an issue](https://github.com/chrissotraidis/ctrpad/issues) with your
 device, its OS version and the steps that led to the problem.
 
